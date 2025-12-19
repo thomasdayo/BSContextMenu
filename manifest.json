@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "BeatSaver Context Menu",
+  "version": "1.0",
+  "description": "選択したBeat Saberの譜面番号をBeatSaverで開きます。",
+  "permissions": [
+    "contextMenus"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "icons": {
+    "48": "icon.png"
+  },
+  
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "d6f2c8a1-3b4e-4f5c-9a7b-8c9d0e1f2a3b", 
+      "strict_min_version": "109.0"
+    }
+  }
+}
