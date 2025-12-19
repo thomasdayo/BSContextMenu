@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "{d6f2c8a1-3b4e-4f5c-9a7b-8c9d0e1f2a3b}": {
+      "updates": [
+        {
+          "version": "1.0",
+          "update_link": "https://github.com/thomasdayo/BSContextMenu"
+        }
+      ]
+    }
+  }
+}
