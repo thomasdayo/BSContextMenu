@@ -8,26 +8,25 @@ const TARGET_URL_PATTERNS = [
   "*://x.com/*"
 ];
 
-browser.runtime.onInstalled.addListener(() => {
-  browser.contextMenus.create({
+// browser.runtime -> chrome.runtime に変更
+chrome.runtime.onInstalled.addListener(() => {
+  chrome.contextMenus.create({
     id: "open-beatsaver",
     title: "BeatSaverで開く: \"%s\"",
     contexts: ["selection"],
-    documentUrlPatterns: TARGET_URL_PATTERNS,
-    icons: {
-      "16": "icon.png",
-      "32": "icon.png"
-    }
+    documentUrlPatterns: TARGET_URL_PATTERNS
   });
 });
 
-browser.contextMenus.onClicked.addListener((info, tab) => {
+// browser.contextMenus -> chrome.contextMenus に変更
+chrome.contextMenus.onClicked.addListener((info, tab) => {
   if (info.menuItemId === "open-beatsaver") {
     const selection = info.selectionText.trim();
 
     if (BSR_KEY_REGEX.test(selection)) {
       const url = `https://beatsaver.com/maps/${selection}`;
-      browser.tabs.create({
+      // browser.tabs -> chrome.tabs に変更
+      chrome.tabs.create({
         url: url,
         active: true
       });
