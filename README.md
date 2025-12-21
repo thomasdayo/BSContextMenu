@@ -47,6 +47,10 @@ Chromeウェブストアでは公開していないため、「デベロッパ�
 
 一覧に「BeatSaver Context Menu」が表示されればインストール完了です。
 
+<img width="1920" height="1032" alt="2025-12-21 132515-2" src="https://github.com/user-attachments/assets/4cd80704-8bfe-4549-aace-db790755a6ce" />
+<img width="1920" height="1032" alt="2025-12-21 132613" src="https://github.com/user-attachments/assets/29dff8b7-62e8-4adc-9cb6-ed720b1f1533" />
+<img width="261" height="765" alt="2025-12-21 132738" src="https://github.com/user-attachments/assets/ae0156b3-9293-4972-8dab-4b8aa36b0ae5" />
+
 ---
 
 ## 📖 使い方（共通）
